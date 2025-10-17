@@ -1,0 +1,20 @@
+Nikita Kucherov,Tampa Bay Lightning,37,84,22
+Nathan MacKinnon,Colorado Avalanche,32,84,25
+Leon Draisaitl,Edmonton Oilers,52,54,32
+David Pastrnak,Boston Bruins,43,63,0
+Mitchell Marner,Toronto Maple Leafs,27,75,18
+Connor McDavid,Edmonton Oilers,26,74,20
+Jack Eichel,Vegas Golden Knights,28,66,32
+Cale Makar,Colorado Avalanche,31,60,6
+Sidney Crosby,Pittsburgh Penguins,33,58,-20
+Clayton Keller,Utah Mammoth,30,60,-12
+Brandon Hagel,Tampa Bay Lightning,35,55,33
+Artemi Panarin,New York Rangers,37,52,-9
+Nick Suzuki,Montreal Canadiens,30,59,19
+Jesper Bratt,New Jersey Devils,21,67,5
+Miko Rantanen,Dallas Stars,32,56,13
+Mark Scheifele,Winnpeg Jets,39,48,12
+William Nylander,Toronto Maple Leafs,45,39,10
+Martin Necas,Carolina Hurricanes,27,56,5
+Matt Duchene,Dallas Stars,30,52,13
+Kyle Connor,Winnipeg Jets,20,70,5
